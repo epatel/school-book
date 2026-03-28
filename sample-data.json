@@ -1,0 +1,781 @@
+{
+  "meta": {
+    "description": "Exempeldatabas för tjänst som hjälper föräldrar följa barns skolprogression",
+    "version": "1.0",
+    "baserat_på": "Lgr22 - Läroplan för grundskolan, förskoleklassen och fritidshemmet",
+    "källa": "Skolverket kunskapskrav och betygskriterier"
+  },
+
+  "bedömningsnivåer": {
+    "åk1_5": {
+      "beskrivning": "Kriterier för bedömning av kunskaper (ej betyg)",
+      "nivåer": [
+        { "kod": "når_ej", "label": "Når ännu ej kriterierna", "beskrivning": "Eleven når ännu inte kriterierna för godtagbara kunskaper" },
+        { "kod": "på_väg", "label": "På väg", "beskrivning": "Eleven är på väg att nå kriterierna" },
+        { "kod": "godtagbar", "label": "Godtagbara kunskaper", "beskrivning": "Eleven når kriterierna för godtagbara kunskaper" },
+        { "kod": "mer_än", "label": "Mer än godtagbara", "beskrivning": "Eleven visar kunskaper utöver godtagbar nivå" }
+      ]
+    },
+    "åk6_9": {
+      "beskrivning": "Betygskriterier enligt Lgr22",
+      "nivåer": [
+        { "kod": "F", "label": "F", "beskrivning": "Når ej kunskapskraven" },
+        { "kod": "E", "label": "E", "beskrivning": "Lägsta godkända betyg" },
+        { "kod": "D", "label": "D", "beskrivning": "Mellan E och C" },
+        { "kod": "C", "label": "C", "beskrivning": "Medelgod kunskapsnivå" },
+        { "kod": "B", "label": "B", "beskrivning": "Mellan C och A" },
+        { "kod": "A", "label": "A", "beskrivning": "Högsta betyg" }
+      ]
+    }
+  },
+
+  "ämnen": {
+    "svenska": {
+      "namn": "Svenska",
+      "kunskapsområden": {
+        "åk1_3": [
+          {
+            "id": "sv_läsa_1_3",
+            "område": "Läsa och skriva",
+            "delmål": [
+              { "id": "sv_ls_01", "beskrivning": "Lässtrategier för att avkoda och förstå texter" },
+              { "id": "sv_ls_02", "beskrivning": "Alfabetet och sambandet mellan ljud och bokstav" },
+              { "id": "sv_ls_03", "beskrivning": "Skriva enkla texter för hand och digitalt" },
+              { "id": "sv_ls_04", "beskrivning": "Stavningsregler och skiljetecken (punkt, frågetecken, utropstecken)" },
+              { "id": "sv_ls_05", "beskrivning": "Stor bokstav i meningar och egennamn" }
+            ]
+          },
+          {
+            "id": "sv_tala_1_3",
+            "område": "Tala, lyssna och samtala",
+            "delmål": [
+              { "id": "sv_tl_01", "beskrivning": "Muntligt berättande i olika sammanhang" },
+              { "id": "sv_tl_02", "beskrivning": "Lyssna aktivt och ställa frågor" },
+              { "id": "sv_tl_03", "beskrivning": "Ge och ta emot enkla instruktioner" }
+            ]
+          },
+          {
+            "id": "sv_text_1_3",
+            "område": "Berättande texter och faktatexter",
+            "delmål": [
+              { "id": "sv_tx_01", "beskrivning": "Berättande texter med tydlig handling" },
+              { "id": "sv_tx_02", "beskrivning": "Enkla faktatexter och instruktioner" },
+              { "id": "sv_tx_03", "beskrivning": "Texter som kombinerar ord och bild" }
+            ]
+          }
+        ],
+        "åk4_6": [
+          {
+            "id": "sv_läsa_4_6",
+            "område": "Läsa och skriva",
+            "delmål": [
+              { "id": "sv_ls_06", "beskrivning": "Lässtrategier för att förstå och tolka texter samt anpassa läsningen" },
+              { "id": "sv_ls_07", "beskrivning": "Skriva berättande och beskrivande texter med varierat språk" },
+              { "id": "sv_ls_08", "beskrivning": "Bearbeta och förbättra egna texter utifrån respons" },
+              { "id": "sv_ls_09", "beskrivning": "Handstil och digitalt skrivande" },
+              { "id": "sv_ls_10", "beskrivning": "Meningsbyggnad, styckeindelning och stavning" }
+            ]
+          },
+          {
+            "id": "sv_tala_4_6",
+            "område": "Tala, lyssna och samtala",
+            "delmål": [
+              { "id": "sv_tl_04", "beskrivning": "Muntliga presentationer med anpassning till mottagare" },
+              { "id": "sv_tl_05", "beskrivning": "Argumentera och uttrycka åsikter" },
+              { "id": "sv_tl_06", "beskrivning": "Samtala om och diskutera texter" }
+            ]
+          },
+          {
+            "id": "sv_text_4_6",
+            "område": "Berättande texter och faktatexter",
+            "delmål": [
+              { "id": "sv_tx_04", "beskrivning": "Skönlitteratur, lyrik och faktatexter för barn och ungdomar" },
+              { "id": "sv_tx_05", "beskrivning": "Texters budskap, uppbyggnad och typiska drag" },
+              { "id": "sv_tx_06", "beskrivning": "Informationssökning och källkritik" }
+            ]
+          }
+        ]
+      }
+    },
+    "matematik": {
+      "namn": "Matematik",
+      "kunskapsområden": {
+        "åk1_3": [
+          {
+            "id": "ma_tal_1_3",
+            "område": "Taluppfattning och tals användning",
+            "delmål": [
+              { "id": "ma_ta_01", "beskrivning": "Naturliga tal 0–1000, tallinjen" },
+              { "id": "ma_ta_02", "beskrivning": "De fyra räknesätten, egenskaper och samband" },
+              { "id": "ma_ta_03", "beskrivning": "Huvudräkning med addition och subtraktion 0–200" },
+              { "id": "ma_ta_04", "beskrivning": "Multiplikation och division, tabellerna 1–10" },
+              { "id": "ma_ta_05", "beskrivning": "Rimlighetsbedömning vid beräkningar" },
+              { "id": "ma_ta_06", "beskrivning": "Del av helhet, enkla bråk (halva, tredjedel, fjärdedel)" }
+            ]
+          },
+          {
+            "id": "ma_geo_1_3",
+            "område": "Geometri",
+            "delmål": [
+              { "id": "ma_ge_01", "beskrivning": "Grundläggande geometriska objekt (triangel, rektangel, cirkel, klot, kub)" },
+              { "id": "ma_ge_02", "beskrivning": "Symmetri i vardagen och naturen" },
+              { "id": "ma_ge_03", "beskrivning": "Jämföra och uppskatta längd, massa, volym och tid" }
+            ]
+          },
+          {
+            "id": "ma_prob_1_3",
+            "område": "Problemlösning",
+            "delmål": [
+              { "id": "ma_pr_01", "beskrivning": "Enkla matematiska problem i vardagsnära situationer" },
+              { "id": "ma_pr_02", "beskrivning": "Formulera frågor utifrån vardagliga situationer" }
+            ]
+          }
+        ],
+        "åk4_6": [
+          {
+            "id": "ma_tal_4_6",
+            "område": "Taluppfattning och tals användning",
+            "delmål": [
+              { "id": "ma_ta_07", "beskrivning": "Tal i decimalform och bråkform" },
+              { "id": "ma_ta_08", "beskrivning": "Positionssystemet, stora och små tal" },
+              { "id": "ma_ta_09", "beskrivning": "De fyra räknesätten med naturliga tal och decimaltal" },
+              { "id": "ma_ta_10", "beskrivning": "Procent och proportionalitet" },
+              { "id": "ma_ta_11", "beskrivning": "Negativa tal och tallinjen" }
+            ]
+          },
+          {
+            "id": "ma_geo_4_6",
+            "område": "Geometri",
+            "delmål": [
+              { "id": "ma_ge_04", "beskrivning": "Omkrets och area i rektanglar och trianglar" },
+              { "id": "ma_ge_05", "beskrivning": "Enhetsbyten (mm, cm, m, km, g, kg, ml, l)" },
+              { "id": "ma_ge_06", "beskrivning": "Koordinatsystem och enkel grafisk framställning" }
+            ]
+          },
+          {
+            "id": "ma_alg_4_6",
+            "område": "Algebra",
+            "delmål": [
+              { "id": "ma_al_01", "beskrivning": "Obekanta tal och enkla ekvationer" },
+              { "id": "ma_al_02", "beskrivning": "Mönster i talföljder och geometriska mönster" }
+            ]
+          },
+          {
+            "id": "ma_stat_4_6",
+            "område": "Statistik och sannolikhet",
+            "delmål": [
+              { "id": "ma_st_01", "beskrivning": "Tabeller och diagram, avläsa och skapa" },
+              { "id": "ma_st_02", "beskrivning": "Medelvärde och enkel sannolikhet" }
+            ]
+          }
+        ]
+      }
+    },
+    "engelska": {
+      "namn": "Engelska",
+      "kunskapsområden": {
+        "åk4_6": [
+          {
+            "id": "en_receptiv_4_6",
+            "område": "Lyssna och läsa – reception",
+            "delmål": [
+              { "id": "en_re_01", "beskrivning": "Förstå enkla instruktioner och vardagliga fraser" },
+              { "id": "en_re_02", "beskrivning": "Läsa och förstå enkla texter om kända ämnen" },
+              { "id": "en_re_03", "beskrivning": "Använda lässtrategier för att förstå engelska texter" }
+            ]
+          },
+          {
+            "id": "en_produktiv_4_6",
+            "område": "Tala, skriva och samtala – produktion",
+            "delmål": [
+              { "id": "en_pr_01", "beskrivning": "Presentera sig och berätta om vardagliga ämnen" },
+              { "id": "en_pr_02", "beskrivning": "Skriva enkla texter med vanliga ord och fraser" },
+              { "id": "en_pr_03", "beskrivning": "Delta i enkla samtal om bekanta ämnen" }
+            ]
+          }
+        ]
+      }
+    },
+    "no": {
+      "namn": "NO (Naturorienterande ämnen)",
+      "beskrivning": "Biologi, Fysik, Kemi",
+      "kunskapsområden": {
+        "åk1_3": [
+          {
+            "id": "no_natur_1_3",
+            "område": "Året runt i naturen",
+            "delmål": [
+              { "id": "no_na_01", "beskrivning": "Djur och växter i närmiljön och deras livscykler" },
+              { "id": "no_na_02", "beskrivning": "Kroppen, sinnen och hälsa" },
+              { "id": "no_na_03", "beskrivning": "Material och deras egenskaper" }
+            ]
+          }
+        ],
+        "åk4_6": [
+          {
+            "id": "no_natur_4_6",
+            "område": "Natur och samhälle",
+            "delmål": [
+              { "id": "no_na_04", "beskrivning": "Människokroppen, organ och deras funktion" },
+              { "id": "no_na_05", "beskrivning": "Ekosystem och näringskedjor" },
+              { "id": "no_na_06", "beskrivning": "Kraft, rörelse och energi i vardagen" },
+              { "id": "no_na_07", "beskrivning": "Vattnets kretslopp och väderfenomen" }
+            ]
+          }
+        ]
+      }
+    },
+    "so": {
+      "namn": "SO (Samhällsorienterande ämnen)",
+      "beskrivning": "Geografi, Historia, Religion, Samhällskunskap",
+      "kunskapsområden": {
+        "åk1_3": [
+          {
+            "id": "so_samhälle_1_3",
+            "område": "Att leva tillsammans",
+            "delmål": [
+              { "id": "so_sa_01", "beskrivning": "Normer och regler i närmiljön, rättigheter och skyldigheter" },
+              { "id": "so_sa_02", "beskrivning": "Närsamhället, yrken och samhällsfunktioner" },
+              { "id": "so_sa_03", "beskrivning": "Tidslinjer och förändring över tid" }
+            ]
+          }
+        ],
+        "åk4_6": [
+          {
+            "id": "so_samhälle_4_6",
+            "område": "Samhälle och historia",
+            "delmål": [
+              { "id": "so_sa_04", "beskrivning": "Sveriges historia, forntid till medeltid" },
+              { "id": "so_sa_05", "beskrivning": "Demokrati och mänskliga rättigheter" },
+              { "id": "so_sa_06", "beskrivning": "Kartor, väderstreck och Sveriges geografi" },
+              { "id": "so_sa_07", "beskrivning": "Världsreligionerna och etiska frågor" }
+            ]
+          }
+        ]
+      }
+    },
+    "idrott": {
+      "namn": "Idrott och hälsa",
+      "kunskapsområden": {
+        "åk1_6": [
+          {
+            "id": "ih_rörelse",
+            "område": "Rörelse",
+            "delmål": [
+              { "id": "ih_rö_01", "beskrivning": "Grovmotoriska rörelser (springa, hoppa, klättra)" },
+              { "id": "ih_rö_02", "beskrivning": "Finmotoriska rörelser och bollspel" },
+              { "id": "ih_rö_03", "beskrivning": "Simkunnighet (minst 200m, varav 50m ryggsim)" }
+            ]
+          },
+          {
+            "id": "ih_hälsa",
+            "område": "Hälsa och livsstil",
+            "delmål": [
+              { "id": "ih_hä_01", "beskrivning": "Fysisk aktivitet och dess påverkan på hälsan" },
+              { "id": "ih_hä_02", "beskrivning": "Friluftsliv och orientering" }
+            ]
+          }
+        ]
+      }
+    },
+    "bild": {
+      "namn": "Bild",
+      "kunskapsområden": {
+        "åk1_6": [
+          {
+            "id": "bi_skapa",
+            "område": "Bildframställning",
+            "delmål": [
+              { "id": "bi_sk_01", "beskrivning": "Skapa bilder med olika material, tekniker och verktyg" },
+              { "id": "bi_sk_02", "beskrivning": "Berätta och uttrycka budskap genom bild" }
+            ]
+          }
+        ]
+      }
+    },
+    "musik": {
+      "namn": "Musik",
+      "kunskapsområden": {
+        "åk1_6": [
+          {
+            "id": "mu_musicera",
+            "område": "Musicerande och skapande",
+            "delmål": [
+              { "id": "mu_ms_01", "beskrivning": "Sjunga i grupp och individuellt" },
+              { "id": "mu_ms_02", "beskrivning": "Spela enkla instrument och rytmer" }
+            ]
+          }
+        ]
+      }
+    },
+    "teknik": {
+      "namn": "Teknik",
+      "kunskapsområden": {
+        "åk1_6": [
+          {
+            "id": "te_teknik",
+            "område": "Tekniska lösningar",
+            "delmål": [
+              { "id": "te_te_01", "beskrivning": "Undersöka och beskriva tekniska lösningar i vardagen" },
+              { "id": "te_te_02", "beskrivning": "Bygga och konstruera med olika material" },
+              { "id": "te_te_03", "beskrivning": "Enkel programmering, stegvisa instruktioner" }
+            ]
+          }
+        ]
+      }
+    }
+  },
+
+  "sociala_och_övergripande_mål": {
+    "beskrivning": "Lärare dokumenterar även sociala färdigheter och övergripande kompetenser (ej betygsgrundande men del av IUP)",
+    "områden": [
+      { "id": "soc_ansvar", "namn": "Ansvar och självständighet", "beskrivning": "Tar ansvar för sitt arbete och sina saker" },
+      { "id": "soc_samarbete", "namn": "Samarbetsförmåga", "beskrivning": "Samarbetar väl med kamrater" },
+      { "id": "soc_fokus", "namn": "Koncentration och uthållighet", "beskrivning": "Kan fokusera på uppgifter under längre tid" },
+      { "id": "soc_initiativ", "namn": "Initiativförmåga", "beskrivning": "Tar initiativ och vågar prova nytt" },
+      { "id": "soc_konflikt", "namn": "Konflikthantering", "beskrivning": "Hanterar konflikter på ett konstruktivt sätt" },
+      { "id": "soc_digital", "namn": "Digital kompetens", "beskrivning": "Använder digitala verktyg på ett ansvarsfullt sätt" }
+    ]
+  },
+
+  "elever": [
+    {
+      "id": "elev_001",
+      "förnamn": "Alma",
+      "efternamn": "Lindqvist",
+      "födelsedatum": "2018-03-15",
+      "årskurs": 2,
+      "skola": "Björkbackens skola",
+      "klass": "2B",
+      "lärare": "Maria Svensson",
+      "iup": {
+        "senaste_uppdatering": "2026-01-20",
+        "utvecklingssamtal": "2026-02-05",
+        "övergripande_kommentar": "Alma är en glad och nyfiken elev som trivs bra i skolan. Stark i läsning, behöver stöd i matematik."
+      },
+      "bedömningar": {
+        "svenska": {
+          "termin": "HT2025",
+          "övergripande_nivå": "mer_än",
+          "detaljer": [
+            { "delmål_id": "sv_ls_01", "nivå": "mer_än", "kommentar": "Läser flytande och med god förståelse, kan återberätta handlingen" },
+            { "delmål_id": "sv_ls_02", "nivå": "godtagbar", "kommentar": "Kan alla bokstäver och ljud" },
+            { "delmål_id": "sv_ls_03", "nivå": "godtagbar", "kommentar": "Skriver korta texter, behöver stöd med längre berättelser" },
+            { "delmål_id": "sv_ls_04", "nivå": "på_väg", "kommentar": "Glömmer ibland punkt och stor bokstav" },
+            { "delmål_id": "sv_tl_01", "nivå": "mer_än", "kommentar": "Berättar gärna och levande i samlingen" },
+            { "delmål_id": "sv_tl_02", "nivå": "mer_än", "kommentar": "Lyssnar aktivt och ställer genomtänkta frågor" }
+          ]
+        },
+        "matematik": {
+          "termin": "HT2025",
+          "övergripande_nivå": "på_väg",
+          "detaljer": [
+            { "delmål_id": "ma_ta_01", "nivå": "godtagbar", "kommentar": "Förstår tal upp till 100, osäker på tal över 100" },
+            { "delmål_id": "ma_ta_02", "nivå": "på_väg", "kommentar": "Förstår addition väl men har svårt med subtraktion med tiotalsövergång" },
+            { "delmål_id": "ma_ta_03", "nivå": "på_väg", "kommentar": "Räknar ofta på fingrarna, behöver automatisera" },
+            { "delmål_id": "ma_ge_01", "nivå": "godtagbar", "kommentar": "Kan namnge och beskriva grundläggande former" },
+            { "delmål_id": "ma_pr_01", "nivå": "på_väg", "kommentar": "Behöver stöd att välja rätt räknesätt vid textuppgifter" }
+          ]
+        },
+        "no": {
+          "termin": "HT2025",
+          "övergripande_nivå": "godtagbar",
+          "detaljer": [
+            { "delmål_id": "no_na_01", "nivå": "mer_än", "kommentar": "Stort intresse för djur, kan mycket om livscykler" },
+            { "delmål_id": "no_na_02", "nivå": "godtagbar", "kommentar": "Kan namnge kroppens sinnen" }
+          ]
+        }
+      },
+      "sociala_omdömen": [
+        { "område_id": "soc_ansvar", "nivå": "godtagbar", "kommentar": "Tar oftast ansvar men behöver påminnelse ibland" },
+        { "område_id": "soc_samarbete", "nivå": "mer_än", "kommentar": "Mycket bra på att samarbeta och inkludera alla" },
+        { "område_id": "soc_fokus", "nivå": "på_väg", "kommentar": "Tappar ibland fokus vid längre arbetspass" }
+      ],
+      "extra_anpassningar": [
+        {
+          "typ": "extra_anpassning",
+          "ämne": "matematik",
+          "beskrivning": "Får arbeta med konkret material (klossar, tallinjer) vid subtraktion",
+          "startdatum": "2025-10-01"
+        }
+      ],
+      "rekommendationer": [
+        { "ämne": "matematik", "fokusområde": "Subtraktion med tiotalsövergång", "prioritet": "hög", "förslag": "Öva subtraktionsstrategier med konkret material hemma, t.ex. lego-klossar" },
+        { "ämne": "svenska", "fokusområde": "Skiljetecken och stavning", "prioritet": "medel", "förslag": "Uppmuntra att skriva dagbok och kontrollera punkt och stor bokstav" },
+        { "ämne": "matematik", "fokusområde": "Automatisering av räknefakta", "prioritet": "medel", "förslag": "Spela mattespel och öva addition/subtraktion dagligen 5-10 min" }
+      ]
+    },
+
+    {
+      "id": "elev_002",
+      "förnamn": "Nils",
+      "efternamn": "Bergström",
+      "födelsedatum": "2017-07-22",
+      "årskurs": 3,
+      "skola": "Björkbackens skola",
+      "klass": "3A",
+      "lärare": "Erik Johansson",
+      "iup": {
+        "senaste_uppdatering": "2026-01-15",
+        "utvecklingssamtal": "2026-02-12",
+        "övergripande_kommentar": "Nils är duktig i matematik och teknik men behöver utveckla sitt skrivande. Arbetar gärna självständigt."
+      },
+      "bedömningar": {
+        "svenska": {
+          "termin": "HT2025",
+          "övergripande_nivå": "på_väg",
+          "detaljer": [
+            { "delmål_id": "sv_ls_01", "nivå": "godtagbar", "kommentar": "Läser med godtagbar hastighet och förståelse" },
+            { "delmål_id": "sv_ls_03", "nivå": "når_ej", "kommentar": "Skriver mycket korta texter med få meningar, svårt att utveckla innehållet" },
+            { "delmål_id": "sv_ls_04", "nivå": "når_ej", "kommentar": "Stavfel är vanliga, blandar gemener och versaler" },
+            { "delmål_id": "sv_ls_05", "nivå": "på_väg", "kommentar": "Kommer ihåg stor bokstav i början men inte alltid vid egennamn" },
+            { "delmål_id": "sv_tl_01", "nivå": "godtagbar", "kommentar": "Kan berätta muntligt men kort" },
+            { "delmål_id": "sv_tx_01", "nivå": "på_väg", "kommentar": "Har svårt att bygga en berättelse med början, mitt och slut" }
+          ]
+        },
+        "matematik": {
+          "termin": "HT2025",
+          "övergripande_nivå": "mer_än",
+          "detaljer": [
+            { "delmål_id": "ma_ta_01", "nivå": "mer_än", "kommentar": "Hanterar tal upp till 1000 utan problem" },
+            { "delmål_id": "ma_ta_02", "nivå": "mer_än", "kommentar": "Förstår alla fyra räknesätten och deras samband" },
+            { "delmål_id": "ma_ta_03", "nivå": "mer_än", "kommentar": "Snabb och säker huvudräkning" },
+            { "delmål_id": "ma_ta_04", "nivå": "godtagbar", "kommentar": "Kan tabellerna 1-5, övar på 6-10" },
+            { "delmål_id": "ma_ta_06", "nivå": "mer_än", "kommentar": "Förstår bråk väl, kan jämföra enkla bråk" },
+            { "delmål_id": "ma_ge_01", "nivå": "godtagbar", "kommentar": "Benämner former korrekt" },
+            { "delmål_id": "ma_pr_01", "nivå": "mer_än", "kommentar": "Löser problem kreativt och kan förklara sin tanke" }
+          ]
+        },
+        "no": {
+          "termin": "HT2025",
+          "övergripande_nivå": "mer_än",
+          "detaljer": [
+            { "delmål_id": "no_na_01", "nivå": "godtagbar", "kommentar": "Grundläggande kunskap om djur och växter" },
+            { "delmål_id": "no_na_03", "nivå": "mer_än", "kommentar": "Stor nyfikenhet, experimenterar gärna med material" }
+          ]
+        },
+        "so": {
+          "termin": "HT2025",
+          "övergripande_nivå": "godtagbar",
+          "detaljer": [
+            { "delmål_id": "so_sa_01", "nivå": "godtagbar", "kommentar": "Förstår regler och varför de behövs" },
+            { "delmål_id": "so_sa_03", "nivå": "godtagbar", "kommentar": "Kan resonera om dåtid och nutid" }
+          ]
+        },
+        "teknik": {
+          "termin": "HT2025",
+          "övergripande_nivå": "mer_än",
+          "detaljer": [
+            { "delmål_id": "te_te_01", "nivå": "mer_än", "kommentar": "Kan förklara hur enkel teknik fungerar" },
+            { "delmål_id": "te_te_02", "nivå": "mer_än", "kommentar": "Bygger gärna och kreativt" },
+            { "delmål_id": "te_te_03", "nivå": "mer_än", "kommentar": "Har börjat med enkel programmering, mycket intresserad" }
+          ]
+        }
+      },
+      "sociala_omdömen": [
+        { "område_id": "soc_ansvar", "nivå": "mer_än", "kommentar": "Mycket ansvarstagande, sköter sina saker" },
+        { "område_id": "soc_samarbete", "nivå": "på_väg", "kommentar": "Föredrar att arbeta ensam, behöver uppmuntras till grupparbete" },
+        { "område_id": "soc_fokus", "nivå": "mer_än", "kommentar": "Hög koncentrationsförmåga vid uppgifter som intresserar" },
+        { "område_id": "soc_initiativ", "nivå": "mer_än", "kommentar": "Tar initiativ i matte och teknik" }
+      ],
+      "extra_anpassningar": [
+        {
+          "typ": "extra_anpassning",
+          "ämne": "svenska",
+          "beskrivning": "Får stödord och bildstöd vid skrivuppgifter, extra tid vid skrivande",
+          "startdatum": "2025-09-15"
+        }
+      ],
+      "rekommendationer": [
+        { "ämne": "svenska", "fokusområde": "Skrivande - utveckla texter", "prioritet": "hög", "förslag": "Skriv korta berättelser tillsammans hemma, använd 'berättelsekarta' med början-mitt-slut" },
+        { "ämne": "svenska", "fokusområde": "Stavning", "prioritet": "hög", "förslag": "Öva stavning med vanliga ord, t.ex. med en stavningsapp 10 min/dag" },
+        { "ämne": "matematik", "fokusområde": "Multiplikationstabellerna 6-10", "prioritet": "medel", "förslag": "Öva tabellerna med spel och ramsor" },
+        { "ämne": "socialt", "fokusområde": "Samarbete", "prioritet": "medel", "förslag": "Uppmuntra lek och aktiviteter med kamrater utanför skolan" }
+      ]
+    },
+
+    {
+      "id": "elev_003",
+      "förnamn": "Saga",
+      "efternamn": "Ekström",
+      "födelsedatum": "2015-11-03",
+      "årskurs": 5,
+      "skola": "Solängsskolan",
+      "klass": "5C",
+      "lärare": "Anna Karlsson",
+      "iup": {
+        "senaste_uppdatering": "2026-02-01",
+        "utvecklingssamtal": "2026-02-20",
+        "övergripande_kommentar": "Saga är en ambitiös och driven elev med höga kunskaper i de flesta ämnen. Extra stark i engelska och svenska."
+      },
+      "bedömningar": {
+        "svenska": {
+          "termin": "HT2025",
+          "övergripande_nivå": "mer_än",
+          "detaljer": [
+            { "delmål_id": "sv_ls_06", "nivå": "mer_än", "kommentar": "Utmärkt läsförståelse, kan tolka och reflektera kring texter" },
+            { "delmål_id": "sv_ls_07", "nivå": "mer_än", "kommentar": "Skriver välstrukturerade texter med varierat språk" },
+            { "delmål_id": "sv_ls_08", "nivå": "godtagbar", "kommentar": "Tar till sig respons men kan utveckla förmågan att ge feedback" },
+            { "delmål_id": "sv_ls_10", "nivå": "mer_än", "kommentar": "God stavning och interpunktion" },
+            { "delmål_id": "sv_tl_04", "nivå": "mer_än", "kommentar": "Tydliga och väl förberedda presentationer" },
+            { "delmål_id": "sv_tx_04", "nivå": "mer_än", "kommentar": "Läser mycket böcker, bred repertoar" },
+            { "delmål_id": "sv_tx_06", "nivå": "godtagbar", "kommentar": "Kan söka information men behöver utveckla källkritiskt tänkande" }
+          ]
+        },
+        "matematik": {
+          "termin": "HT2025",
+          "övergripande_nivå": "godtagbar",
+          "detaljer": [
+            { "delmål_id": "ma_ta_07", "nivå": "godtagbar", "kommentar": "Förstår decimaltal, behöver mer övning med bråk" },
+            { "delmål_id": "ma_ta_09", "nivå": "godtagbar", "kommentar": "Klarar de fyra räknesätten men långsam vid division" },
+            { "delmål_id": "ma_ta_10", "nivå": "på_väg", "kommentar": "Har svårt med procentberäkningar" },
+            { "delmål_id": "ma_ge_04", "nivå": "godtagbar", "kommentar": "Beräknar omkrets korrekt, osäker på area" },
+            { "delmål_id": "ma_al_01", "nivå": "godtagbar", "kommentar": "Löser enkla ekvationer" },
+            { "delmål_id": "ma_st_01", "nivå": "mer_än", "kommentar": "Duktig på att avläsa och skapa diagram" }
+          ]
+        },
+        "engelska": {
+          "termin": "HT2025",
+          "övergripande_nivå": "mer_än",
+          "detaljer": [
+            { "delmål_id": "en_re_01", "nivå": "mer_än", "kommentar": "Mycket god hörförståelse" },
+            { "delmål_id": "en_re_02", "nivå": "mer_än", "kommentar": "Läser engelska barnböcker på fritiden" },
+            { "delmål_id": "en_pr_01", "nivå": "mer_än", "kommentar": "Talar flytande engelska med bra uttal" },
+            { "delmål_id": "en_pr_02", "nivå": "godtagbar", "kommentar": "Skriver bra men gör grammatikfel ibland" },
+            { "delmål_id": "en_pr_03", "nivå": "mer_än", "kommentar": "Deltar aktivt i samtal på engelska" }
+          ]
+        },
+        "no": {
+          "termin": "HT2025",
+          "övergripande_nivå": "godtagbar",
+          "detaljer": [
+            { "delmål_id": "no_na_04", "nivå": "godtagbar", "kommentar": "Kan beskriva kroppens viktigaste organ" },
+            { "delmål_id": "no_na_05", "nivå": "godtagbar", "kommentar": "Förstår enkla näringskedjor" },
+            { "delmål_id": "no_na_07", "nivå": "mer_än", "kommentar": "Intresserad av väder, kan förklara vattnets kretslopp" }
+          ]
+        },
+        "so": {
+          "termin": "HT2025",
+          "övergripande_nivå": "mer_än",
+          "detaljer": [
+            { "delmål_id": "so_sa_04", "nivå": "mer_än", "kommentar": "Stort intresse för historia, kan resonera kring orsaker och konsekvenser" },
+            { "delmål_id": "so_sa_05", "nivå": "mer_än", "kommentar": "God förståelse för demokratiska principer" },
+            { "delmål_id": "so_sa_06", "nivå": "godtagbar", "kommentar": "Kan använda karta och namnge Sveriges landskap" }
+          ]
+        },
+        "idrott": {
+          "termin": "HT2025",
+          "övergripande_nivå": "godtagbar",
+          "detaljer": [
+            { "delmål_id": "ih_rö_01", "nivå": "godtagbar", "kommentar": "Deltar aktivt" },
+            { "delmål_id": "ih_rö_03", "nivå": "mer_än", "kommentar": "Simkunnig, simmar 200m utan problem" }
+          ]
+        }
+      },
+      "sociala_omdömen": [
+        { "område_id": "soc_ansvar", "nivå": "mer_än", "kommentar": "Mycket ansvarstagande och pålitlig" },
+        { "område_id": "soc_samarbete", "nivå": "godtagbar", "kommentar": "Bra samarbetsförmåga" },
+        { "område_id": "soc_fokus", "nivå": "mer_än", "kommentar": "Mycket god koncentrationsförmåga" },
+        { "område_id": "soc_initiativ", "nivå": "mer_än", "kommentar": "Tar initiativ och hjälper andra" }
+      ],
+      "extra_anpassningar": [],
+      "rekommendationer": [
+        { "ämne": "matematik", "fokusområde": "Procent och bråk", "prioritet": "hög", "förslag": "Öva procent med vardagliga exempel (rabatter, recept) och visualisera bråk med tårtbitar" },
+        { "ämne": "matematik", "fokusområde": "Area", "prioritet": "medel", "förslag": "Öva areaberäkning med praktiska uppgifter, t.ex. mäta rum hemma" },
+        { "ämne": "svenska", "fokusområde": "Källkritik", "prioritet": "medel", "förslag": "Diskutera nyheter tillsammans, öva att jämföra olika källor" }
+      ]
+    },
+
+    {
+      "id": "elev_004",
+      "förnamn": "Hugo",
+      "efternamn": "Andersson",
+      "födelsedatum": "2014-05-10",
+      "årskurs": 6,
+      "skola": "Solängsskolan",
+      "klass": "6A",
+      "lärare": "Karin Pettersson",
+      "iup": {
+        "senaste_uppdatering": "2026-01-25",
+        "utvecklingssamtal": "2026-02-15",
+        "övergripande_kommentar": "Hugo har utvecklats mycket detta läsår. Stark i NO och matematik. Behöver fortsätta utveckla sitt skriftliga uttryck i svenska och SO."
+      },
+      "bedömningar": {
+        "svenska": {
+          "termin": "HT2025",
+          "betyg": "D",
+          "detaljer": [
+            { "delmål_id": "sv_ls_06", "nivå": "C", "kommentar": "God läsförståelse, kan tolka budskap i texter" },
+            { "delmål_id": "sv_ls_07", "nivå": "E", "kommentar": "Skriver fungerande texter men behöver utveckla struktur och ordval" },
+            { "delmål_id": "sv_ls_08", "nivå": "E", "kommentar": "Tar till sig viss respons men bearbetar sällan texten grundligt" },
+            { "delmål_id": "sv_ls_10", "nivå": "D", "kommentar": "Acceptabel stavning men svårt med kommatering" },
+            { "delmål_id": "sv_tl_04", "nivå": "C", "kommentar": "Gör bra muntliga presentationer" },
+            { "delmål_id": "sv_tl_05", "nivå": "C", "kommentar": "Kan argumentera och uttrycka åsikter" },
+            { "delmål_id": "sv_tx_05", "nivå": "D", "kommentar": "Förstår texters uppbyggnad men kan inte alltid beskriva det" },
+            { "delmål_id": "sv_tx_06", "nivå": "E", "kommentar": "Behöver utveckla informationssökning och källkritik" }
+          ]
+        },
+        "matematik": {
+          "termin": "HT2025",
+          "betyg": "B",
+          "detaljer": [
+            { "delmål_id": "ma_ta_07", "nivå": "B", "kommentar": "God förståelse för decimaltal och bråk" },
+            { "delmål_id": "ma_ta_09", "nivå": "A", "kommentar": "Snabb och säker i alla fyra räknesätten" },
+            { "delmål_id": "ma_ta_10", "nivå": "C", "kommentar": "Beräknar procent men har ibland svårt med tillämpning" },
+            { "delmål_id": "ma_ge_04", "nivå": "B", "kommentar": "Beräknar omkrets och area korrekt" },
+            { "delmål_id": "ma_ge_05", "nivå": "A", "kommentar": "Säker på enhetsbyten" },
+            { "delmål_id": "ma_al_01", "nivå": "B", "kommentar": "Löser ekvationer med säkerhet" },
+            { "delmål_id": "ma_st_01", "nivå": "C", "kommentar": "Kan avläsa diagram, behöver öva att skapa egna" },
+            { "delmål_id": "ma_st_02", "nivå": "C", "kommentar": "Förstår medelvärde, osäker på sannolikhet" }
+          ]
+        },
+        "engelska": {
+          "termin": "HT2025",
+          "betyg": "C",
+          "detaljer": [
+            { "delmål_id": "en_re_01", "nivå": "C", "kommentar": "Förstår talad engelska i vardagstempo" },
+            { "delmål_id": "en_re_02", "nivå": "C", "kommentar": "Läser och förstår åldersanpassade texter" },
+            { "delmål_id": "en_pr_01", "nivå": "C", "kommentar": "Kan berätta och presentera med relativt god flyt" },
+            { "delmål_id": "en_pr_02", "nivå": "D", "kommentar": "Skriver korta texter, behöver utöka ordförråd" },
+            { "delmål_id": "en_pr_03", "nivå": "C", "kommentar": "Deltar i samtal men behöver ibland stöd" }
+          ]
+        },
+        "no": {
+          "termin": "HT2025",
+          "betyg": "A",
+          "detaljer": [
+            { "delmål_id": "no_na_04", "nivå": "A", "kommentar": "Utmärkt kunskap om kroppens organ och funktioner" },
+            { "delmål_id": "no_na_05", "nivå": "A", "kommentar": "Kan resonera om ekosystem och samband" },
+            { "delmål_id": "no_na_06", "nivå": "A", "kommentar": "Stor förståelse för fysikaliska begrepp" },
+            { "delmål_id": "no_na_07", "nivå": "B", "kommentar": "God kunskap om vattnets kretslopp" }
+          ]
+        },
+        "so": {
+          "termin": "HT2025",
+          "betyg": "D",
+          "detaljer": [
+            { "delmål_id": "so_sa_04", "nivå": "D", "kommentar": "Kan redogöra för historiska händelser men behöver utveckla resonemang" },
+            { "delmål_id": "so_sa_05", "nivå": "C", "kommentar": "Förstår demokratins grundprinciper" },
+            { "delmål_id": "so_sa_06", "nivå": "D", "kommentar": "Grundläggande geografikunskap" },
+            { "delmål_id": "so_sa_07", "nivå": "E", "kommentar": "Behöver utveckla kunskaper om världsreligionerna" }
+          ]
+        },
+        "idrott": {
+          "termin": "HT2025",
+          "betyg": "B",
+          "detaljer": [
+            { "delmål_id": "ih_rö_01", "nivå": "A", "kommentar": "Idrottsintresserad, mycket god motorik" },
+            { "delmål_id": "ih_rö_03", "nivå": "B", "kommentar": "Simkunnig" },
+            { "delmål_id": "ih_hä_01", "nivå": "B", "kommentar": "God förståelse för hälsa och träning" }
+          ]
+        },
+        "teknik": {
+          "termin": "HT2025",
+          "betyg": "A",
+          "detaljer": [
+            { "delmål_id": "te_te_01", "nivå": "A", "kommentar": "Analytisk och kan förklara tekniska system" },
+            { "delmål_id": "te_te_02", "nivå": "A", "kommentar": "Bygger kreativa lösningar" },
+            { "delmål_id": "te_te_03", "nivå": "A", "kommentar": "Programmerar med Scratch och förstår loopar och villkor" }
+          ]
+        }
+      },
+      "sociala_omdömen": [
+        { "område_id": "soc_ansvar", "nivå": "C", "kommentar": "Tar generellt ansvar men kan glömma läxor ibland" },
+        { "område_id": "soc_samarbete", "nivå": "B", "kommentar": "Bra lagspelare, hjälper gärna andra" },
+        { "område_id": "soc_fokus", "nivå": "B", "kommentar": "Fokuserad i ämnen han tycker om, behöver mer uthållighet i andra" },
+        { "område_id": "soc_digital", "nivå": "A", "kommentar": "Mycket god digital kompetens" }
+      ],
+      "extra_anpassningar": [],
+      "nationella_prov": {
+        "åk6": {
+          "svenska": { "resultat": "D", "datum": "2026-03-15" },
+          "matematik": { "resultat": "B", "datum": "2026-03-20" },
+          "engelska": { "resultat": "C", "datum": "2026-03-18" }
+        }
+      },
+      "rekommendationer": [
+        { "ämne": "svenska", "fokusområde": "Skriftlig produktion", "prioritet": "hög", "förslag": "Skriv regelbundet, t.ex. bokrecensioner eller dagbok. Fokusera på styckeindelning och varierat språk" },
+        { "ämne": "svenska", "fokusområde": "Källkritik och informationssökning", "prioritet": "medel", "förslag": "Öva att söka information från olika källor och jämföra dem" },
+        { "ämne": "so", "fokusområde": "Världsreligioner", "prioritet": "hög", "förslag": "Läs om världsreligionerna och jämför likheter och skillnader" },
+        { "ämne": "matematik", "fokusområde": "Statistik och sannolikhet", "prioritet": "medel", "förslag": "Skapa egna undersökningar och diagram" },
+        { "ämne": "engelska", "fokusområde": "Skriftlig produktion och ordförråd", "prioritet": "medel", "förslag": "Läs engelska böcker och skriv korta sammanfattningar" }
+      ]
+    },
+
+    {
+      "id": "elev_005",
+      "förnamn": "Wilma",
+      "efternamn": "Nilsson",
+      "födelsedatum": "2018-09-28",
+      "årskurs": 2,
+      "skola": "Björkbackens skola",
+      "klass": "2B",
+      "lärare": "Maria Svensson",
+      "iup": {
+        "senaste_uppdatering": "2026-01-18",
+        "utvecklingssamtal": "2026-02-08",
+        "övergripande_kommentar": "Wilma har gjort stora framsteg med läsningen detta läsår. Behöver fortsatt stöd i både läsning och matematik men utvecklas positivt."
+      },
+      "bedömningar": {
+        "svenska": {
+          "termin": "HT2025",
+          "övergripande_nivå": "på_väg",
+          "detaljer": [
+            { "delmål_id": "sv_ls_01", "nivå": "på_väg", "kommentar": "Läser enkla texter men behöver stöd vid längre ord, ljudar fortfarande" },
+            { "delmål_id": "sv_ls_02", "nivå": "godtagbar", "kommentar": "Kan alfabetet och ljud-bokstavskoppling" },
+            { "delmål_id": "sv_ls_03", "nivå": "på_väg", "kommentar": "Skriver korta meningar med stöd" },
+            { "delmål_id": "sv_ls_04", "nivå": "når_ej", "kommentar": "Blandar ofta gemener och versaler, få skiljetecken" },
+            { "delmål_id": "sv_tl_01", "nivå": "godtagbar", "kommentar": "Berättar med stöd av bilder" },
+            { "delmål_id": "sv_tl_02", "nivå": "godtagbar", "kommentar": "Lyssnar bra men behöver uppmuntran att delta" }
+          ]
+        },
+        "matematik": {
+          "termin": "HT2025",
+          "övergripande_nivå": "på_väg",
+          "detaljer": [
+            { "delmål_id": "ma_ta_01", "nivå": "på_väg", "kommentar": "Räknar säkert till 50, osäker därefter" },
+            { "delmål_id": "ma_ta_02", "nivå": "på_väg", "kommentar": "Förstår addition men kämpar med subtraktion" },
+            { "delmål_id": "ma_ta_03", "nivå": "når_ej", "kommentar": "Behöver konkret material vid beräkningar" },
+            { "delmål_id": "ma_ge_01", "nivå": "godtagbar", "kommentar": "Kan identifiera grundläggande geometriska former" },
+            { "delmål_id": "ma_pr_01", "nivå": "på_väg", "kommentar": "Svårt att förstå textuppgifter, behöver bildstöd" }
+          ]
+        },
+        "no": {
+          "termin": "HT2025",
+          "övergripande_nivå": "godtagbar",
+          "detaljer": [
+            { "delmål_id": "no_na_01", "nivå": "godtagbar", "kommentar": "Intresserad av djur och natur" },
+            { "delmål_id": "no_na_02", "nivå": "godtagbar", "kommentar": "Kan berätta om kroppens sinnen" }
+          ]
+        }
+      },
+      "sociala_omdömen": [
+        { "område_id": "soc_ansvar", "nivå": "godtagbar", "kommentar": "Tar ansvar för sina saker" },
+        { "område_id": "soc_samarbete", "nivå": "mer_än", "kommentar": "Omtänksam och hjälpsam kamrat" },
+        { "område_id": "soc_fokus", "nivå": "på_väg", "kommentar": "Tappar fokus lätt, behöver pauser och stöd" },
+        { "område_id": "soc_initiativ", "nivå": "på_väg", "kommentar": "Lite försiktig, behöver uppmuntran att våga" }
+      ],
+      "extra_anpassningar": [
+        {
+          "typ": "extra_anpassning",
+          "ämne": "svenska",
+          "beskrivning": "Läser med lärare i liten grupp 3 ggr/vecka, får anpassade texter på lägre nivå",
+          "startdatum": "2025-08-20"
+        },
+        {
+          "typ": "extra_anpassning",
+          "ämne": "matematik",
+          "beskrivning": "Konkret material (tiobasblock), bildstöd vid textuppgifter, anpassat tempo",
+          "startdatum": "2025-08-20"
+        }
+      ],
+      "rekommendationer": [
+        { "ämne": "svenska", "fokusområde": "Läsflyt", "prioritet": "hög", "förslag": "Läs tillsammans med barnet 15 min varje dag, välj böcker barnet tycker om. Växla mellan att barnet läser och att ni läser högt" },
+        { "ämne": "svenska", "fokusområde": "Skrivande och skiljetecken", "prioritet": "hög", "förslag": "Skriv korta meddelanden och listor tillsammans, öva punkt och stor bokstav" },
+        { "ämne": "matematik", "fokusområde": "Taluppfattning 0-100", "prioritet": "hög", "förslag": "Räkna i vardagen: pengar, frukt, leksaker. Använda tallinjen och tiobasblock" },
+        { "ämne": "matematik", "fokusområde": "Subtraktion", "prioritet": "hög", "förslag": "Öva subtraktion med konkreta saker, t.ex. 'du har 10 godis, äter 3, hur många kvar?'" },
+        { "ämne": "socialt", "fokusområde": "Självförtroende och initiativ", "prioritet": "medel", "förslag": "Uppmuntra och berömma framsteg, låt barnet göra val och ta initiativ hemma" }
+      ]
+    }
+  ]
+}
